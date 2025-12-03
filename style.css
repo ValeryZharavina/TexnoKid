@@ -1,0 +1,140 @@
+
+  /* Базовые стили для body */
+  body {
+    line-height: 1.5;
+    background-color: #8cd6f8;
+    color: #333333;
+    padding:10px 60px;
+  }
+  
+  /* Стили для header, main, footer */
+  header, main, footer {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 5px;
+  }
+  
+  /* Используем flexbox для шапки */
+  header {
+    display: flex;
+    justify-content: space-between; 
+    text-align: center;
+  }
+  .nav-links {
+    display: flex;
+    list-style: none; /* не нужно для div */
+    gap: 20px;
+    background-color: #4355f5;
+    padding: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.nav-links a:hover {
+    background-color: #b6b1b1;
+}
+
+  .Shapka{
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  main {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap; /* опционально */
+    justify-content: flex-start;
+  }
+.card {
+    border: 3px solid rgb(255, 184, 54);
+    border-radius: 6px;
+    padding: 16px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+    width: 500px;
+    text-align: center;
+  }  
+  
+  .card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+  }
+  
+   .card2 {
+    border: 3px solid rgb(54, 175, 255);
+    border-radius: 6px;
+    padding: 16px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+    width: 500px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }  
+  
+  .card2 img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+  }
+  .card3 {
+    border: 3px solid rgb(125, 228, 66);
+    border-radius: 6px;
+    padding: 16px;
+    box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+    width: 500px;
+    text-align: center;
+    margin-left: auto;
+  }  
+  
+  .card3 img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+  }
+.infblock {
+  margin-left: auto;
+  margin-right: auto;
+}
+.block{
+    display: flex;
+    justify-content: space-between; /* равномерное распределение по ширине */
+    align-items: center; /* выравнивание по центру по вертикали */
+    width: 110%;
+     margin-left: auto;
+    margin-right: auto;
+  }
+  .item {
+    display: flex;
+    flex-direction: column; /* текст под картинкой */
+    align-items: center;
+    max-width: 18%; /* чтобы 5 элементов вместились в строку */
+     margin-left: auto;
+    margin-right: auto;
+  }
+  .item img {
+    max-width: 100%;
+    height: auto;
+  }
+  .table{
+    align-items: center;
+  }
+  .Zapis{
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .Text{
+       margin-left: auto;
+    margin-right: auto;
+  }
+  
+
